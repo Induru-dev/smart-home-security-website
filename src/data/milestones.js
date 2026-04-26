@@ -1,0 +1,51 @@
+export const milestonesData = [
+  {
+    id: 1,
+    date: 'September 2025',
+    status: 'Completed',
+    title: 'Project Proposal',
+    marks: 6,
+  },
+  {
+    id: 2,
+    date: 'January 2026',
+    status: 'Completed',
+    title: 'Progress Presentation I',
+    marks: 6,
+  },
+  {
+    id: 3,
+    date: 'March 2026',
+    status: 'Completed',
+    title: 'Progress Presentation II',
+    marks: 18,
+  },
+  {
+    id: 4,
+    date: 'April 2026',
+    status: 'Completed',
+    title: 'Research Paper Submission',
+    marks: 10,
+  },
+  {
+    id: 5,
+    date: 'April 2026',
+    status: 'Completed',
+    title: 'Website Assessment',
+    marks: 2,
+  },
+  {
+    id: 6,
+    date: 'November 2026',
+    status: 'Upcoming',
+    title: 'Final Report Submission',
+    marks: 19,
+  },
+  {
+    id: 7,
+    date: 'November 2026',
+    status: 'Upcoming',
+    title: 'Final Presentation & Viva',
+    marks: 20,
+  },
+]
