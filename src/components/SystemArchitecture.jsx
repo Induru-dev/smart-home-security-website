@@ -35,7 +35,7 @@ export default function SystemArchitecture() {
         <div className="fade-in-section mb-4">
           <p className="section-label"></p>
         </div>
-        <h2 className="fade-in-section delay-100 font-sans font-bold text-red text-3xl md:text-4xl mb-4">
+        <h2 className="fade-in-section delay-100 font-sans font-bold text-white text-3xl md:text-4xl mb-4">
           System Architecture
         </h2>
         <p className="fade-in-section delay-200 font-sans text-text-muted text-base max-w-2xl mb-12 leading-relaxed">
